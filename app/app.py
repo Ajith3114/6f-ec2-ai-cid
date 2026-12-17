@@ -1,5 +1,5 @@
 # Edit these values first. Use Dev or Prod and a version like v2.0.
-ENVIRONMENT = "Dev"
+ENVIRONMENT = "demo"
 VERSION = "v6.0"
 
 # Change only the next print line for the syntax exercise.
